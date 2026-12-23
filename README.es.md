@@ -1,6 +1,6 @@
 # 📈 Salto 2031
 
-[![Salto 2031](guia/assets/banner-es.jpg)](https://inematds.github.io/salto-2031/guia/es/)
+[![Salto 2031](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salto-2031/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ Saber mucho siempre fue la ventaja de quienes estudiaron. La IA puso esa ventaja
 
 ## 📖 Guía de uso
 
-Consulta la guía completa con los gráficos y el cálculo en **https://inematds.github.io/salto-2031/guia/es/**
+Consulta la guía completa con los gráficos y el cálculo en **https://linnoff88-dev.github.io/arckhe-salto-2031/guia/es/**
 
 ## Para empezar
 
-Abre la [instrucción en la guía](https://inematds.github.io/salto-2031/guia/es/#comecar), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
+Abre la [instrucción en la guía](https://linnoff88-dev.github.io/arckhe-salto-2031/guia/es/#comecar), cópiala y pégala en una conversación nueva de ChatGPT, Claude o Gemini.
 
 ---
 
@@ -23,7 +23,7 @@ Abre la [instrucción en la guía](https://inematds.github.io/salto-2031/guia/es
 Puedes usar la guía sin instalar nada. Para modificar el proyecto, necesitas Node 18 o una versión más reciente. El proyecto no tiene dependencias. Para generar los gráficos en PNG, también necesitas Chromium. Se probó en Linux el 22/12/2026.
 
 ```bash
-git clone https://github.com/inematds/salto-2031
+git clone https://github.com/linnoff88-dev/arckhe-salto-2031
 cd salto-2031
 node --test tests/salto.test.js     # 12 pruebas
 node ferramentas/dados.js           # guarda kit/dados.json
@@ -68,4 +68,4 @@ El kit funciona sin IA. Solo usas IA si pegas la instrucción, con tu propio pla
 
 Los enlaces están en `kit/dados.json` y junto a cada gráfico en la guía. «En 5 a 10 años, el conocimiento dejará de marcar la diferencia» es la opinión de Nei Maldaner.
 
-Contenido abierto y gratuito de [INEMA.CLUB](https://inema.club).
+Contenido abierto y gratuito de [ARCKHÉ AI](https://arckhe).

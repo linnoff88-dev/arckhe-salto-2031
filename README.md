@@ -1,6 +1,6 @@
 # 📈 Salto 2031
 
-[![Salto 2031](guia/assets/banner.jpg)](https://inematds.github.io/salto-2031/guia/)
+[![Salto 2031](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salto-2031/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Saber muito sempre foi a vantagem de quem estudou. A IA entregou isso a todo mun
 
 ## 📖 Guia de uso
 
-Guia completo, com os gráficos e a conta: **https://inematds.github.io/salto-2031/guia/**
+Guia completo, com os gráficos e a conta: **https://linnoff88-dev.github.io/arckhe-salto-2031/guia/**
 
 ## Para começar
 
@@ -23,7 +23,7 @@ Abra o [pedido](kit/PEDIDO-PARA-SUA-IA.md), copie e cole numa conversa nova do C
 Não há o que instalar para usar. Para mexer: Node 18 ou mais novo, sem dependências. Os PNG dos gráficos pedem também o Chromium. Testado em Linux, em 22/12/2026.
 
 ```bash
-git clone https://github.com/inematds/salto-2031
+git clone https://github.com/linnoff88-dev/arckhe-salto-2031
 cd salto-2031
 node --test tests/salto.test.js     # 12 testes
 node ferramentas/dados.js           # grava kit/dados.json
@@ -68,4 +68,4 @@ O que gasta IA: nada no kit. A IA só entra se você usar o pedido, no seu plano
 
 Os links estão em `kit/dados.json` e ao lado de cada gráfico no guia. "Em 5 a 10 anos o conhecimento deixa de diferenciar" é a opinião de Nei Maldaner.
 
-Conteúdo aberto e gratuito do [INEMA.CLUB](https://inema.club).
+Conteúdo aberto e gratuito do [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-salto-2031).

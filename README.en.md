@@ -1,6 +1,6 @@
 # 📈 Salto 2031
 
-[![Salto 2031](guia/assets/banner-en.jpg)](https://inematds.github.io/salto-2031/guia/en/)
+[![Salto 2031](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-salto-2031/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,11 +10,11 @@ Knowing a lot has always given people who studied an edge. AI gave everyone that
 
 ## 📖 User guide
 
-Read the full guide with the charts and calculator at **https://inematds.github.io/salto-2031/guia/en/**
+Read the full guide with the charts and calculator at **https://linnoff88-dev.github.io/arckhe-salto-2031/guia/en/**
 
 ## Getting started
 
-Open the [prompt in the guide](https://inematds.github.io/salto-2031/guia/en/#comecar), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
+Open the [prompt in the guide](https://linnoff88-dev.github.io/arckhe-salto-2031/guia/en/#comecar), copy it, and paste it into a new chat in ChatGPT, Claude, or Gemini.
 
 ---
 
@@ -23,7 +23,7 @@ Open the [prompt in the guide](https://inematds.github.io/salto-2031/guia/en/#co
 You can use the guide without installing anything. To make changes, use Node 18 or newer. There are no dependencies. You’ll also need Chromium to generate the PNG charts. Tested on Linux on December 22, 2026.
 
 ```bash
-git clone https://github.com/inematds/salto-2031
+git clone https://github.com/linnoff88-dev/arckhe-salto-2031
 cd salto-2031
 node --test tests/salto.test.js     # 12 tests
 node ferramentas/dados.js           # writes kit/dados.json
@@ -68,4 +68,4 @@ The kit itself uses no AI. If you try the prompt, it runs under your own AI plan
 
 The links are in `kit/dados.json` and next to each chart in the guide. “In 5 to 10 years, knowledge will stop giving people an edge” is Nei Maldaner’s opinion.
 
-Free and open content from [INEMA.CLUB](https://inema.club).
+Free and open content from [ARCKHÉ AI](https://arckhe).
